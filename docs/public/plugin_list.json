@@ -857,6 +857,23 @@
         "calabiyau",
         "kq"
       ]
+    },
+    "OverwatchStats": {
+      "link": "https://github.com/XTsat/Overwatch_Stats",
+      "avatar": "https://github.com/XTsat.png",
+      "cover": "https://raw.githubusercontent.com/XTsat/Overwatch_Stats/main/ICON.png",
+      "branch": "main",
+      "type": "tip",
+      "content": "普通",
+      "info": "守望先锋国服战绩查询：绑定战网后群内查战绩总结、单局详情、强度指数、英雄云图、省榜与绝活榜，直接出图",
+      "installMsg": "需自备 Overstats 后端：留空「后端地址」时插件会在首条查询指令上自动安装并启动（首次约 2-3 分钟），也可直接填现成后端地址；插件本身只依赖 httpx。",
+      "alias": [
+        "ow",
+        "守望先锋",
+        "overwatch",
+        "owstats",
+        "守望"
+      ]
     }
   },
   "adapter_plugins": [
@@ -919,7 +936,8 @@
     "GsBrowserUse",
     "GsComputerUse",
     "GsMail",
-    "CalabiyauUID"
+    "CalabiyauUID",
+    "OverwatchStats"
   ],
   "extra": {}
 }
