@@ -873,6 +873,19 @@
         "overwatch",
         "owstats",
         "守望"
+    "PlanetUID": {
+      "link": "https://github.com/xiowo/PlanetUID",
+      "avatar": "https://github.com/xiowo.png",
+      "cover": "https://raw.githubusercontent.com/xiowo/PlanetUID/main/ICON.png",
+      "branch": "main",
+      "type": "tip",
+      "content": "普通",
+      "info": "一个星布谷地插件",
+      "alias": [
+        "杏鲍菇",
+        "星布谷地",
+        "petitiplanet",
+        "pp"
       ]
     }
   },
@@ -938,6 +951,7 @@
     "GsMail",
     "CalabiyauUID",
     "OverwatchStats"
+    "PlanetUID"
   ],
   "extra": {}
 }
