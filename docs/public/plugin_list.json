@@ -873,6 +873,8 @@
         "overwatch",
         "owstats",
         "守望"
+      ]
+    },
     "PlanetUID": {
       "link": "https://github.com/xiowo/PlanetUID",
       "avatar": "https://github.com/xiowo.png",
@@ -886,6 +888,23 @@
         "星布谷地",
         "petitiplanet",
         "pp"
+      ]
+    },
+    "core_mihoyo": {
+      "link": "https://github.com/Genshin-bots/core_mihoyo",
+      "avatar": "https://github.com/Genshin-bots.png",
+      "cover": "https://raw.githubusercontent.com/Genshin-bots/core_mihoyo/main/ICON.png",
+      "branch": "main",
+      "type": "info",
+      "content": "元插件",
+      "info": "米游社 API、账号数据、扫码登录与第三方游戏数据站 API 基础设施元插件",
+      "installMsg": "这是 GsCore 元插件，主要向其他业务插件提供米游社 API、账号数据与扫码登录等基础设施，不是独立业务插件，是否继续安装？",
+      "alias": [
+        "core_mihoyo",
+        "mihoyo",
+        "米游社",
+        "米哈游",
+        "元插件"
       ]
     }
   },
@@ -950,8 +969,9 @@
     "GsComputerUse",
     "GsMail",
     "CalabiyauUID",
-    "OverwatchStats"
-    "PlanetUID"
+    "OverwatchStats",
+    "PlanetUID",
+    "core_mihoyo"
   ],
   "extra": {}
 }
