@@ -906,6 +906,23 @@
         "米哈游",
         "元插件"
       ]
+    },
+    "FunUID": {
+      "link": "https://github.com/wei-la-ya/FunUID",
+      "avatar": "https://github.com/wei-la-ya.png",
+      "cover": "https://raw.githubusercontent.com/wei-la-ya/FunUID/main/ICON.png",
+      "branch": "main",
+      "type": "tip",
+      "content": "普通",
+      "info": "GsCore 群聊娱乐插件：钓鱼、木鱼、钥匙宝箱、猜谜、棋类、签到等多种群聊小游戏",
+      "installMsg": "",
+      "alias": [
+        "funuid",
+        "娱乐菜单",
+        "娱乐",
+        "钓鱼",
+        "木鱼"
+      ]
     }
   },
   "adapter_plugins": [
@@ -920,7 +937,8 @@
     "ChisaEating",
     "YumekoSleep",
     "MingChaoBQ",
-    "PGRGachaSim"
+    "PGRGachaSim",
+    "FunUID"
   ],
   "tool_plugins": [
     "AliceUID",

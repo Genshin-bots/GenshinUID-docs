@@ -27,3 +27,5 @@ meta.json
 dist
 
 /.idea
+
+.commandcode
