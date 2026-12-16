@@ -136,11 +136,24 @@
       "link": "https://github.com/KimigaiiWuyi/GenshinUID",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://s2.loli.net/2023/03/25/bareSdYcsmRPOyZ.png",
-      "branch": "main",
+      "branch": "v4",
       "type": "tip",
       "content": "普通",
       "info": "全功能原神插件",
       "installMsg": "",
+      "require_plugins": [
+        {
+          "id": "core_mihoyo",
+          "min_version": "0.1.0",
+          "reason": "提供米游社 API、账号与推送数据表、每日签到及第三方原神数据站接口"
+        }
+      ],
+      "recommend_plugins": [
+        {
+          "id": "GsMail",
+          "reason": "未安装时仅无法使用树脂溢出邮箱特别提醒功能，其余查询与推送不受影响"
+        }
+      ],
       "alias": [
         "gsuid",
         "gs",
@@ -831,6 +844,8 @@
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://raw.githubusercontent.com/KimigaiiWuyi/GsMail/master/ICON.png",
       "branch": "master",
+      "kind": "meta",
+      "provides": "mail",
       "type": "tip",
       "content": "AI",
       "info": "邮件基础设施插件，为其他插件和 AI 提供统一发信入口，支持 SMTP 与腾讯 Agently Mail 邮箱池",
@@ -895,6 +910,8 @@
       "avatar": "https://github.com/Genshin-bots.png",
       "cover": "https://raw.githubusercontent.com/Genshin-bots/core_mihoyo/main/ICON.png",
       "branch": "main",
+      "kind": "meta",
+      "provides": "core_mihoyo",
       "type": "info",
       "content": "元插件",
       "info": "米游社 API、账号数据、扫码登录与第三方游戏数据站 API 基础设施元插件",
