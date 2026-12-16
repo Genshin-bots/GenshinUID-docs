@@ -1,17 +1,27 @@
 // 导入fs模块，用于读取文件
 import fs from 'node:fs'
 
+type PluginDepEntry = string | {
+  id: string
+  min_version?: string
+  reason?: string
+}
+
 // 定义插件数据结构
 interface PluginData {
   link: string
   avatar: string
   cover: string
   branch: string
+  kind?: 'plugin' | 'meta'
+  provides?: string
   type: string
   content: string
   info: string
   installMsg: string
   alias: string[]
+  require_plugins?: PluginDepEntry[]
+  recommend_plugins?: PluginDepEntry[]
 }
 
 // 定义一个接口，描述plugin_list.json的结构

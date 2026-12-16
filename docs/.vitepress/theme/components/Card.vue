@@ -1,16 +1,26 @@
 <script setup lang="ts">
 import json from '../../../public/plugin_list.json'
 
+type PluginDepEntry = string | {
+  id: string
+  min_version?: string
+  reason?: string
+}
+
 interface PluginData {
   link: string
   avatar: string
   cover: string
   branch: string
+  kind?: 'plugin' | 'meta'
+  provides?: string
   type: string
   content: string
   info: string
   installMsg: string
   alias: string[]
+  require_plugins?: PluginDepEntry[]
+  recommend_plugins?: PluginDepEntry[]
 }
 
 interface PluginList {
@@ -65,110 +75,114 @@ function getBadgeType(type: string): 'tip' | 'danger' | 'info' | 'warning' | und
 
   return undefined
 }
+
+function extractDepIds(entries?: PluginDepEntry[]): string[] {
+  if (!Array.isArray(entries))
+    return []
+  return entries
+    .map(item => (typeof item === 'string' ? item.trim() : item?.id?.trim() ?? ''))
+    .filter(Boolean)
+}
+
+function getRequiredBadgeText(data: PluginData): string {
+  const ids = extractDepIds(data.require_plugins)
+  if (ids.length === 0)
+    return ''
+  return ids.length === 1 ? `依赖 ${ids[0]}` : `依赖 ${ids.length} 项`
+}
+
+function getRecommendedBadgeText(data: PluginData): string {
+  const ids = extractDepIds(data.recommend_plugins)
+  if (ids.length === 0)
+    return ''
+  return ids.length === 1 ? `推荐 ${ids[0]}` : `推荐 ${ids.length} 项`
+}
+
+function getCardTooltip(data: PluginData): string {
+  const parts: string[] = [data.info]
+  const reqIds = extractDepIds(data.require_plugins)
+  const recIds = extractDepIds(data.recommend_plugins)
+  if (reqIds.length > 0)
+    parts.push(`必需依赖：${reqIds.join('、')}`)
+  if (recIds.length > 0)
+    parts.push(`推荐搭配：${recIds.join('、')}`)
+  return parts.filter(Boolean).join('\n')
+}
+// 合并展示分组，避免工具与娱乐插件卡片模板重复
+const pluginSections = [
+  { title: '🛠️ 工具插件', items: toolPlugins },
+  { title: '🎮 娱乐插件', items: funPlugins },
+]
 </script>
 
 <template>
-  <!-- 工具插件 -->
-  <h2 class="section-title">
-    <span class="section-title-text">🛠️ 工具插件</span>
-  </h2>
-  <div class="list">
-    <div
-      v-for="(item, index) in toolPlugins"
-      :key="index"
-      class="card" :class="[{ 'card-deprecated': isDeprecated(item.data) }]"
-      @click.prevent="() => goToPage(item.data.link)"
-    >
-      <div class="icon">
-        <img
-          :src="item.data.cover || item.data.avatar"
-          alt=""
-        >
-      </div>
-      <div class="info">
-        <div class="title">
-          <span>{{ item.name }}</span>
-          <Badge
-            :type="getBadgeType(item.data.type)"
-            :text="item.data.content"
-          />
+  <template v-for="section in pluginSections" :key="section.title">
+    <h2 class="section-title">
+      <span class="section-title-text">{{ section.title }}</span>
+    </h2>
+    <div class="list">
+      <div
+        v-for="(item, index) in section.items"
+        :key="index"
+        class="card" :class="[{ 'card-deprecated': isDeprecated(item.data) }]"
+        :title="getCardTooltip(item.data)"
+        @click.prevent="() => goToPage(item.data.link)"
+      >
+        <div class="icon">
+          <img
+            :src="item.data.cover || item.data.avatar"
+            alt=""
+          >
         </div>
-        <p class="description">
-          {{ item.data.info }}
-        </p>
-      </div>
-      <div class="avatar">
-        <img
-          loading="lazy"
-          :src="item.data.avatar"
-          :alt="`${item.name}'s avatar`"
-        >
-      </div>
-      <div class="arrow">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          class="icon_arrow"
-        >
-          <path
-            d="M13.4697 17.9697C13.1768 18.2626 13.1768 18.7374 13.4697 19.0303C13.7626 19.3232 14.2374 19.3232 14.5303 19.0303L20.3232 13.2374C21.0066 12.554 21.0066 11.446 20.3232 10.7626L14.5303 4.96967C14.2374 4.67678 13.7626 4.67678 13.4697 4.96967C13.1768 5.26256 13.1768 5.73744 13.4697 6.03033L18.6893 11.25H4C3.58579 11.25 3.25 11.5858 3.25 12C3.25 12.4142 3.58579 12.75 4 12.75H18.6893L13.4697 17.9697Z"
-          />
-        </svg>
+        <div class="info">
+          <div class="title">
+            <span>{{ item.name }}</span>
+            <Badge
+              :type="getBadgeType(item.data.type)"
+              :text="item.data.content"
+            />
+            <Badge
+              v-if="item.data.kind === 'meta' && item.data.content !== '元插件'"
+              type="info"
+              text="Meta"
+            />
+            <Badge
+              v-if="getRequiredBadgeText(item.data)"
+              type="warning"
+              :text="getRequiredBadgeText(item.data)"
+            />
+            <Badge
+              v-if="getRecommendedBadgeText(item.data)"
+              type="info"
+              :text="getRecommendedBadgeText(item.data)"
+            />
+          </div>
+          <p class="description">
+            {{ item.data.info }}
+          </p>
+        </div>
+        <div class="avatar">
+          <img
+            loading="lazy"
+            :src="item.data.avatar"
+            :alt="`${item.name}'s avatar`"
+          >
+        </div>
+        <div class="arrow">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            fill="none"
+            viewBox="0 0 24 24"
+            class="icon_arrow"
+          >
+            <path
+              d="M13.4697 17.9697C13.1768 18.2626 13.1768 18.7374 13.4697 19.0303C13.7626 19.3232 14.2374 19.3232 14.5303 19.0303L20.3232 13.2374C21.0066 12.554 21.0066 11.446 20.3232 10.7626L14.5303 4.96967C14.2374 4.67678 13.7626 4.67678 13.4697 4.96967C13.1768 5.26256 13.1768 5.73744 13.4697 6.03033L18.6893 11.25H4C3.58579 11.25 3.25 11.5858 3.25 12C3.25 12.4142 3.58579 12.75 4 12.75H18.6893L13.4697 17.9697Z"
+            />
+          </svg>
+        </div>
       </div>
     </div>
-  </div>
-
-  <!-- 娱乐插件 -->
-  <h2 class="section-title">
-    <span class="section-title-text">🎮 娱乐插件</span>
-  </h2>
-  <div class="list">
-    <div
-      v-for="(item, index) in funPlugins"
-      :key="index"
-      class="card" :class="[{ 'card-deprecated': isDeprecated(item.data) }]"
-      @click.prevent="() => goToPage(item.data.link)"
-    >
-      <div class="icon">
-        <img
-          :src="item.data.cover || item.data.avatar"
-          alt=""
-        >
-      </div>
-      <div class="info">
-        <div class="title">
-          <span>{{ item.name }}</span>
-          <Badge
-            :type="getBadgeType(item.data.type)"
-            :text="item.data.content"
-          />
-        </div>
-        <p class="description">
-          {{ item.data.info }}
-        </p>
-      </div>
-      <div class="avatar">
-        <img
-          loading="lazy"
-          :src="item.data.avatar"
-          :alt="`${item.name}'s avatar`"
-        >
-      </div>
-      <div class="arrow">
-        <svg
-          xmlns="http://www.w3.org/2000/svg"
-          fill="none"
-          viewBox="0 0 24 24"
-          class="icon_arrow"
-        >
-          <path
-            d="M13.4697 17.9697C13.1768 18.2626 13.1768 18.7374 13.4697 19.0303C13.7626 19.3232 14.2374 19.3232 14.5303 19.0303L20.3232 13.2374C21.0066 12.554 21.0066 11.446 20.3232 10.7626L14.5303 4.96967C14.2374 4.67678 13.7626 4.67678 13.4697 4.96967C13.1768 5.26256 13.1768 5.73744 13.4697 6.03033L18.6893 11.25H4C3.58579 11.25 3.25 11.5858 3.25 12C3.25 12.4142 3.58579 12.75 4 12.75H18.6893L13.4697 17.9697Z"
-          />
-        </svg>
-      </div>
-    </div>
-  </div>
+  </template>
 </template>
 
 <style>
