@@ -303,6 +303,13 @@
       "content": "普通",
       "info": "全功能绝区零查询插件",
       "installMsg": "",
+      "require_plugins": [
+        {
+          "id": "core_mihoyo",
+          "min_version": "0.1.0",
+          "reason": "提供米游社 API、账号与绑定数据表、每日签到及米游社错误码"
+        }
+      ],
       "alias": [
         "zzz",
         "绝区零",
@@ -898,6 +905,13 @@
       "type": "tip",
       "content": "普通",
       "info": "一个星布谷地插件",
+      "require_plugins": [
+        {
+          "id": "core_mihoyo",
+          "min_version": "0.1.0",
+          "reason": "提供米游社 API、账号数据表与签到能力"
+        }
+      ],
       "alias": [
         "杏鲍菇",
         "星布谷地",
