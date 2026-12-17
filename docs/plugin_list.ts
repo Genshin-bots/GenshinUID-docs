@@ -20,6 +20,8 @@ interface PluginData {
   info: string
   installMsg: string
   alias: string[]
+  /** 上架时间（ISO 8601），控制台「按上架时间排序」用 */
+  listed_at?: string
   require_plugins?: PluginDepEntry[]
   recommend_plugins?: PluginDepEntry[]
 }
