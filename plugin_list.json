@@ -1,6 +1,7 @@
 {
   "plugins": {
     "AliceUID": {
+      "listed_at": "2026-10-22T14:51:14+08:00",
       "link": "https://github.com/dddada123/AliceUID",
       "avatar": "https://github.com/dddada123.png",
       "cover": "https://raw.githubusercontent.com/dddada123/AliceUID/main/ICON.png",
@@ -12,6 +13,7 @@
       "alias": ["aliceuid", "nikke", "妮姬"]
     },
     "MingChaoBQ": {
+      "listed_at": "2026-09-28T05:02:23+08:00",
       "link": "https://github.com/Xbaiyz12/MingChaoBQ",
       "avatar": "https://github.com/Xbaiyz12.png",
       "cover": "https://raw.githubusercontent.com/Xbaiyz12/MingChaoBQ/main/ICON.png",
@@ -29,6 +31,7 @@
       ]
     },
     "MusicUID": {
+      "listed_at": "2026-09-25T22:44:34+08:00",
       "link": "https://github.com/Xbaiyz12/MusicUID",
       "avatar": "https://github.com/Xbaiyz12.png",
       "cover": "https://raw.githubusercontent.com/Xbaiyz12/MusicUID/main/ICON.png",
@@ -47,6 +50,7 @@
       ]
     },
     "RoverSign": {
+      "listed_at": "2026-05-22T03:12:10+08:00",
       "link": "https://github.com/Loping151/RoverSign",
       "avatar": "https://github.com/Loping151.png",
       "cover": "https://files.seeusercontent.com/2026/05/21/6wVj/ICON-1.png",
@@ -62,6 +66,7 @@
       ]
     },
     "ScoreEcho": {
+      "listed_at": "2026-05-22T03:12:10+08:00",
       "link": "https://github.com/Loping151/ScoreEcho",
       "avatar": "https://github.com/Loping151.png",
       "cover": "https://files.seeusercontent.com/2026/05/21/6wVj/ICON-1.png",
@@ -76,6 +81,7 @@
       ]
     },
     "TodayEcho": {
+      "listed_at": "2026-05-22T03:12:10+08:00",
       "link": "https://github.com/Loping151/TodayEcho",
       "avatar": "https://github.com/Loping151.png",
       "cover": "https://files.seeusercontent.com/2026/05/21/6wVj/ICON-1.png",
@@ -90,6 +96,7 @@
       ]
     },
     "CNBUpload": {
+      "listed_at": "2026-09-07T10:31:00+08:00",
       "link": "https://github.com/herijian1/CNBUpload",
       "avatar": "https://raw.githubusercontent.com/herijian1/small/refs/heads/main/herijian.png",
       "cover": "https://raw.githubusercontent.com/herijian1/small/refs/heads/main/herijian.png",
@@ -103,6 +110,7 @@
       ]
     },
     "core_plugin_memes": {
+      "listed_at": "2026-05-02T07:06:11+08:00",
       "link": "https://github.com/Loping151/core_plugin_memes",
       "avatar": "https://github.com/Loping151.png",
       "cover": "https://pic1.imgdb.cn/item/69a110b7d9fa54ce3f18b9fe.png",
@@ -117,6 +125,7 @@
       ]
     },
     "StarRailUID": {
+      "listed_at": "2023-10-16T04:05:59+08:00",
       "link": "https://github.com/baiqwerdvd/StarRailUID",
       "avatar": "https://github.com/baiqwerdvd.png",
       "cover": "https://s2.loli.net/2023/04/30/kvZgaVLo5fATI6h.png",
@@ -133,6 +142,7 @@
       ]
     },
     "GenshinUID": {
+      "listed_at": "2023-10-16T04:05:59+08:00",
       "link": "https://github.com/KimigaiiWuyi/GenshinUID",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://s2.loli.net/2023/03/25/bareSdYcsmRPOyZ.png",
@@ -161,6 +171,7 @@
       ]
     },
     "mys_qrlogin": {
+      "listed_at": "2023-10-16T04:05:59+08:00",
       "link": "https://github.com/RBAmeto/gsuidcore_mys_qrlogin",
       "avatar": "https://github.com/RBAmeto.png",
       "cover": "https://s2.loli.net/2024/08/21/dOXW1qf9Gz35Qar.png",
@@ -175,6 +186,7 @@
       ]
     },
     "honkai_sign": {
+      "listed_at": "2023-10-16T04:05:59+08:00",
       "link": "https://github.com/RBAmeto/gsuidcore_honkai_sign",
       "avatar": "https://github.com/RBAmeto.png",
       "cover": "https://s2.loli.net/2024/08/21/dOXW1qf9Gz35Qar.png",
@@ -189,6 +201,7 @@
       ]
     },
     "maimai_plugin": {
+      "listed_at": "2023-10-16T04:05:59+08:00",
       "link": "https://github.com/Agnes4m/maimai_plugin",
       "avatar": "https://github.com/Agnes4m.png",
       "cover": "https://s2.loli.net/2024/08/20/IlrxcWVp4ZGqAzR.png",
@@ -203,6 +216,7 @@
       ]
     },
     "WzryUID": {
+      "listed_at": "2023-10-16T04:05:59+08:00",
       "link": "https://github.com/KimigaiiWuyi/WzryUID",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://s2.loli.net/2024/01/07/axQ4wLcNHyO9RUr.png",
@@ -218,6 +232,7 @@
       ]
     },
     "ArknightsUID": {
+      "listed_at": "2023-10-16T04:05:59+08:00",
       "link": "https://github.com/baiqwerdvd/ArknightsUID",
       "avatar": "https://github.com/baiqwerdvd.png",
       "cover": "https://s2.loli.net/2023/10/30/eFZmkfrni9bBjdV.png",
@@ -234,6 +249,7 @@
       ]
     },
     "BlueArchiveUID": {
+      "listed_at": "2023-10-16T04:05:59+08:00",
       "link": "https://github.com/KimigaiiWuyi/BlueArchiveUID",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://s2.loli.net/2023/09/23/bVKDjUXpJ8onLEc.png",
@@ -250,6 +266,7 @@
       ]
     },
     "MajsoulUID": {
+      "listed_at": "2024-01-01T23:37:55+08:00",
       "link": "https://github.com/KimigaiiWuyi/MajsoulUID",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://s11.ax1x.com/2024/01/07/pFSmJdf.png",
@@ -266,6 +283,7 @@
       ]
     },
     "LOLegendsUID": {
+      "listed_at": "2024-01-30T02:18:53+08:00",
       "link": "https://github.com/KimigaiiWuyi/LOLegendsUID",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://s11.ax1x.com/2024/01/16/pFFC129.png",
@@ -281,6 +299,7 @@
       ]
     },
     "CS2UID": {
+      "listed_at": "2024-06-14T16:23:08+08:00",
       "link": "https://github.com/Agnes4m/CS2UID",
       "avatar": "https://github.com/Agnes4m.png",
       "cover": "https://s2.loli.net/2024/08/20/4CwrKpM1g2tUYWL.jpg",
@@ -295,6 +314,7 @@
       ]
     },
     "ZZZeroUID": {
+      "listed_at": "2024-07-07T03:49:26+08:00",
       "link": "https://github.com/ZZZure/ZZZeroUID",
       "avatar": "https://avatars.githubusercontent.com/u/167495548",
       "cover": "https://s2.loli.net/2024/08/20/9zQ8Ac4vFTKkfNw.png",
@@ -317,6 +337,7 @@
       ]
     },
     "WutheringWavesUID": {
+      "listed_at": "2024-08-12T00:16:55+08:00",
       "link": "https://github.com/tyql688/WutheringWavesUID",
       "avatar": "https://github.com/tyql688.png",
       "cover": "https://s2.loli.net/2024/08/20/m4D3cslY6R1SM2X.png",
@@ -328,6 +349,7 @@
       "alias": []
     },
     "XutheringWavesUID": {
+      "listed_at": "2025-12-04T14:55:19+08:00",
       "link": "https://github.com/Loping151/XutheringWavesUID",
       "avatar": "https://prod-alicdn-community.kurobbs.com/headCode/akijueyuan.jpg?x-oss-process=image%2Fformat%2Cwebp%2Fresize%2Cw_264",
       "cover": "https://files.seeusercontent.com/2026/05/21/6wVj/ICON-1.png",
@@ -345,6 +367,7 @@
       ]
     },
     "VAUID": {
+      "listed_at": "2024-11-13T16:29:01+08:00",
       "link": "https://github.com/Agnes4m/VAUID",
       "avatar": "https://github.com/Agnes4m.png",
       "cover": "https://s2.loli.net/2024/10/29/GMS6InAs2bWX8ey.png",
@@ -359,6 +382,7 @@
       ]
     },
     "SayuStock": {
+      "listed_at": "2024-12-15T08:00:05+08:00",
       "link": "https://github.com/KimigaiiWuyi/SayuStock",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://s2.loli.net/2024/12/15/jsdFXuWnmTEMePY.png",
@@ -374,6 +398,7 @@
       ]
     },
     "DeltaUID": {
+      "listed_at": "2025-08-28T13:20:40+08:00",
       "link": "https://github.com/Agnes4m/DeltaUID",
       "avatar": "https://github.com/Agnes4m.png",
       "cover": "https://s2.loli.net/2025/08/27/kvsjNfriEO2UoTy.png",
@@ -389,6 +414,7 @@
       ]
     },
     "DNAUID": {
+      "listed_at": "2025-11-18T05:24:02+08:00",
       "link": "https://github.com/tyql688/DNAUID",
       "avatar": "https://github.com/tyql688.png",
       "cover": "https://s2.loli.net/2025/11/17/SD57tfZIMxOFizV.png",
@@ -404,6 +430,7 @@
       ]
     },
     "EndUID": {
+      "listed_at": "2026-02-19T00:43:45+08:00",
       "link": "https://github.com/Loping151/EndUID",
       "avatar": "https://github.com/Loping151.png",
       "cover": "https://files.seeusercontent.com/2026/02/18/R7bw/ICON.png",
@@ -418,6 +445,7 @@
       ]
     },
     "BeyondUID": {
+      "listed_at": "2026-02-19T00:43:45+08:00",
       "link": "https://github.com/baiqwerdvd/BeyondUID",
       "avatar": "https://github.com/baiqwerdvd.png",
       "cover": "https://files.seeusercontent.com/2026/02/18/B8vc/229670c.png",
@@ -431,6 +459,7 @@
       ]
     },
     "PsyTest": {
+      "listed_at": "2023-10-16T04:05:59+08:00",
       "link": "https://github.com/KimigaiiWuyi/gsuidcore_psytest",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://s2.loli.net/2023/10/05/GHjJNWBP4nezgIU.png",
@@ -446,6 +475,7 @@
       ]
     },
     "aemeth_ai": {
+      "listed_at": "2026-02-20T22:58:06+08:00",
       "link": "https://github.com/SyameimaruAyame/aemeth_ai",
       "avatar": "https://github.com/SyameimaruAyame.png",
       "cover": "https://github.com/SyameimaruAyame.png",
@@ -459,6 +489,7 @@
       ]
     },
     "pokemon": {
+      "listed_at": "2023-11-03T10:18:42+08:00",
       "link": "https://github.com/jiluoQAQ/Pokemon",
       "avatar": "https://github.com/jiluoQAQ.png",
       "cover": "https://s2.loli.net/2023/11/03/mW1ykVxItGRSqjN.png",
@@ -474,6 +505,7 @@
       ]
     },
     "RH_ComfyUI": {
+      "listed_at": "2026-03-09T04:52:21+08:00",
       "link": "https://github.com/KimigaiiWuyi/RH_ComfyUI",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://files.seeusercontent.com/2026/03/08/N4bs/ICON.png",
@@ -489,6 +521,7 @@
       ]
     },
     "RocomUID": {
+      "listed_at": "2026-04-05T14:09:51+08:00",
       "link": "https://github.com/jiluoQAQ/RocomUID",
       "avatar": "https://github.com/jiluoQAQ.png",
       "cover": "https://files.seeusercontent.com/2026/04/02/Knq0/ICON.png",
@@ -503,6 +536,7 @@
       ]
     },
     "NTEUID": {
+      "listed_at": "2026-04-25T15:11:48+08:00",
       "link": "https://github.com/tyql688/NTEUID",
       "avatar": "https://github.com/tyql688.png",
       "cover": "https://raw.githubusercontent.com/tyql688/NTEUID/main/ICON.png",
@@ -519,6 +553,7 @@
       ]
     },
     "PGRUID": {
+      "listed_at": "2026-04-30T22:43:11+08:00",
       "link": "https://github.com/Loping151/PGRUID",
       "avatar": "https://github.com/Loping151.png",
       "cover": "https://raw.githubusercontent.com/Loping151/PGRUID/refs/heads/main/ICON.png",
@@ -533,6 +568,7 @@
       ]
     },
     "PGRGachaSim": {
+      "listed_at": "2026-10-22T16:20:40+08:00",
       "link": "https://github.com/Xbaiyz12/PGRGachaSim",
       "avatar": "https://github.com/Xbaiyz12.png",
       "cover": "https://raw.githubusercontent.com/Xbaiyz12/PGRGachaSim/main/ICON.png",
@@ -551,6 +587,7 @@
       ]
     },
     "CCUID": {
+      "listed_at": "2026-05-27T18:48:22+08:00",
       "link": "https://github.com/tyql688/CCUID",
       "avatar": "https://github.com/tyql688.png",
       "cover": "https://raw.githubusercontent.com/tyql688/CCUID/master/ICON.png",
@@ -565,6 +602,7 @@
       ]
     },
     "BBBUID": {
+      "listed_at": "2026-05-31T18:24:56+08:00",
       "link": "https://github.com/Neroliu/BBBUID",
       "avatar": "https://github.com/Neroliu.png",
       "cover": "https://raw.githubusercontent.com/Neroliu/BBBUID/main/ICON.png",
@@ -581,6 +619,7 @@
       ]
     },
     "gs_kuro_cos": {
+      "listed_at": "2026-06-10T20:51:08+08:00",
       "link": "https://github.com/MimoKit/gs_kuro_cos",
       "avatar": "https://github.com/MimoKit.png",
       "cover": "https://raw.githubusercontent.com/MimoKit/gs_kuro_cos/main/ICON.png",
@@ -597,6 +636,7 @@
       ]
     },
     "VrChatUID": {
+      "listed_at": "2026-06-10T20:44:37+08:00",
       "link": "https://github.com/Agnes4m/VrChatUID",
       "avatar": "https://github.com/Agnes4m.png",
       "cover": "https://raw.githubusercontent.com/Agnes4m/VrchatUID/main/ICON.png",
@@ -610,6 +650,7 @@
       ]
     },
     "TodayWaifu": {
+      "listed_at": "2026-06-14T18:56:42+08:00",
       "link": "https://github.com/MimoKit/TodayWaifu",
       "avatar": "https://github.com/MimoKit.png",
       "cover": "https://raw.githubusercontent.com/MimoKit/TodayWaifu/main/ICON.png",
@@ -627,6 +668,7 @@
       ]
     },
     "ChisaEating": {
+      "listed_at": "2026-07-06T11:41:32+08:00",
       "link": "https://github.com/MimoKit/ChisaEating",
       "avatar": "https://github.com/MimoKit.png",
       "cover": "https://raw.githubusercontent.com/MimoKit/ChisaEating/main/ICON.png",
@@ -645,6 +687,7 @@
       ]
     },
     "YumekoSleep": {
+      "listed_at": "2026-09-07T10:31:30+08:00",
       "link": "https://github.com/MimoKit/YumekoSleep",
       "avatar": "https://github.com/MimoKit.png",
       "cover": "https://raw.githubusercontent.com/MimoKit/YumekoSleep/main/ICON.png",
@@ -664,6 +707,7 @@
       ]
     },
     "MinecraftQueqiao": {
+      "listed_at": "2026-09-14T06:11:01+08:00",
       "link": "https://github.com/sssysy/MinecraftQueqiao",
       "avatar": "https://github.com/sssysy.png",
       "cover": "https://raw.githubusercontent.com/sssysy/MinecraftQueqiao/main/ICON.png",
@@ -681,6 +725,7 @@
       ]
     },
     "GTAOLUID": {
+      "listed_at": "2026-10-09T10:04:35+08:00",
       "link": "https://github.com/sssysy/GTAOLUID",
       "avatar": "https://github.com/sssysy.png",
       "cover": "https://raw.githubusercontent.com/sssysy/GTAOLUID/main/ICON.png",
@@ -696,6 +741,7 @@
       ]
     },
     "Dota2UID": {
+      "listed_at": "2026-10-09T10:35:26+08:00",
       "alias": [
         "dota2",
         "dota2forge",
@@ -711,6 +757,7 @@
       "type": "tip"
     },
     "SteamUID": {
+      "listed_at": "2026-10-20T14:35:22+08:00",
       "link": "https://github.com/sssysy/SteamUID",
       "avatar": "https://github.com/sssysy.png",
       "cover": "https://raw.githubusercontent.com/sssysy/SteamUID/main/ICON.png",
@@ -726,6 +773,7 @@
       ]
     },
     "OneBotUID": {
+      "listed_at": "2026-10-31T14:02:25+08:00",
       "link": "https://github.com/xiowo/OneBotUID",
       "avatar": "https://github.com/xiowo.png",
       "cover": "https://raw.githubusercontent.com/xiowo/OneBotUID/main/ICON.png",
@@ -739,6 +787,7 @@
       ]
     },
     "QQBotUID": {
+      "listed_at": "2026-10-31T14:02:25+08:00",
       "link": "https://github.com/xiowo/QQBotUID",
       "avatar": "https://github.com/xiowo.png",
       "cover": "https://raw.githubusercontent.com/xiowo/QQBotUID/main/ICON.png",
@@ -752,6 +801,7 @@
       ]
     },
     "WzryScanLogin": {
+      "listed_at": "2026-10-31T14:07:52+08:00",
       "link": "https://github.com/1055169799/WzryScanLogin",
       "avatar": "https://github.com/1055169799.png",
       "cover": "https://raw.githubusercontent.com/1055169799/WzryScanLogin/main/ICON.png",
@@ -769,6 +819,7 @@
       ]
     },
     "VideoResolver": {
+      "listed_at": "2026-11-01T00:57:57+08:00",
       "link": "https://github.com/bvzrays/VideoResolver",
       "avatar": "https://github.com/bvzrays.png",
       "cover": "https://raw.githubusercontent.com/bvzrays/VideoResolver/main/ICON.png",
@@ -785,6 +836,7 @@
       ]
     },
     "DailyAnalyisis": {
+      "listed_at": "2026-11-01T01:08:30+08:00",
       "link": "https://github.com/bvzrays/DailyAnalyisis",
       "avatar": "https://github.com/bvzrays.png",
       "cover": "https://raw.githubusercontent.com/bvzrays/DailyAnalyisis/main/ICON.png",
@@ -802,6 +854,7 @@
       ]
     },
     "ParserUID": {
+      "listed_at": "2026-11-02T11:55:53+08:00",
       "link": "https://github.com/sssysy/ParserUID",
       "avatar": "https://github.com/sssysy.png",
       "cover": "https://raw.githubusercontent.com/sssysy/ParserUID/main/ICON.png",
@@ -817,6 +870,7 @@
       ]
     },
     "GsBrowserUse": {
+      "listed_at": "2026-11-13T04:39:27+08:00",
       "link": "https://github.com/KimigaiiWuyi/GsBrowserUse",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://raw.githubusercontent.com/KimigaiiWuyi/GsBrowserUse/main/ICON.png",
@@ -832,6 +886,7 @@
       ]
     },
     "GsComputerUse": {
+      "listed_at": "2026-11-13T04:39:27+08:00",
       "link": "https://github.com/KimigaiiWuyi/GsComputerUse",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://raw.githubusercontent.com/KimigaiiWuyi/GsComputerUse/main/ICON.png",
@@ -847,6 +902,7 @@
       ]
     },
     "GsMail": {
+      "listed_at": "2026-11-13T04:39:27+08:00",
       "link": "https://github.com/KimigaiiWuyi/GsMail",
       "avatar": "https://github.com/KimigaiiWuyi.png",
       "cover": "https://raw.githubusercontent.com/KimigaiiWuyi/GsMail/master/ICON.png",
@@ -865,6 +921,7 @@
       ]
     },
     "CalabiyauUID": {
+      "listed_at": "2026-11-30T09:54:33+08:00",
       "link": "https://github.com/sssysy/CalabiyauUID",
       "avatar": "https://github.com/sssysy.png",
       "cover": "https://raw.githubusercontent.com/sssysy/CalabiyauUID/master/ICON.png",
@@ -881,6 +938,7 @@
       ]
     },
     "OverwatchStats": {
+      "listed_at": "2026-12-09T18:33:14+08:00",
       "link": "https://github.com/XTsat/Overwatch_Stats",
       "avatar": "https://github.com/XTsat.png",
       "cover": "https://raw.githubusercontent.com/XTsat/Overwatch_Stats/main/ICON.png",
@@ -898,6 +956,7 @@
       ]
     },
     "PlanetUID": {
+      "listed_at": "2026-12-06T21:27:22+08:00",
       "link": "https://github.com/xiowo/PlanetUID",
       "avatar": "https://github.com/xiowo.png",
       "cover": "https://raw.githubusercontent.com/xiowo/PlanetUID/main/ICON.png",
@@ -920,6 +979,7 @@
       ]
     },
     "core_mihoyo": {
+      "listed_at": "2026-12-09T04:51:17+08:00",
       "link": "https://github.com/Genshin-bots/core_mihoyo",
       "avatar": "https://github.com/Genshin-bots.png",
       "cover": "https://raw.githubusercontent.com/Genshin-bots/core_mihoyo/main/ICON.png",
@@ -939,6 +999,7 @@
       ]
     },
     "FunUID": {
+      "listed_at": "2026-12-11T12:01:48+08:00",
       "link": "https://github.com/wei-la-ya/FunUID",
       "avatar": "https://github.com/wei-la-ya.png",
       "cover": "https://raw.githubusercontent.com/wei-la-ya/FunUID/main/ICON.png",
