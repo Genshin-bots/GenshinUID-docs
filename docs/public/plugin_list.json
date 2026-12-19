@@ -862,6 +862,13 @@
       "type": "tip",
       "content": "普通",
       "info": "多平台聚合解析器。可插拔第三方和自定义的解析器和皮肤包，内置20+平台。",
+      "recommend_plugins": [
+        {
+          "id": "OneBotUID",
+          "reason": "本插件的 [触发解析贴表情、音乐解析为卡片发送] 等功能依赖 OneBotUID，不通过 OneBotUID 连接无法使用上述功能",
+          "default_checked": false
+        }
+      ],
       "alias": [
         "视频解析",
         "parser",
