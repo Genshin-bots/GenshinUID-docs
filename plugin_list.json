@@ -59,6 +59,13 @@
       "content": "普通",
       "info": "鸣潮签到",
       "installMsg": "",
+      "require_plugins": [
+        {
+          "id": "core_kuro",
+          "min_version": "0.1.1",
+          "reason": "提供库洛 API、账号绑定与数据表，支持鸣潮、战双及库街区签到"
+        }
+      ],
       "alias": [
         "鸣潮签到",
         "roversign",
@@ -75,6 +82,13 @@
       "content": "普通",
       "info": "鸣潮声骸评分",
       "installMsg": "",
+      "recommend_plugins": [
+        {
+          "id": "XutheringWavesUID",
+          "reason": "提供角色资源文件、别名表、国际服分析登录与自动 UID 同步；未安装时仍可独立运行，但部分联动功能缺失",
+          "default_checked": false
+        }
+      ],
       "alias": [
         "声骸评分",
         "scoreecho"
@@ -90,6 +104,13 @@
       "content": "普通",
       "info": "鸣潮模拟梭哈声骸，基于XWUID",
       "installMsg": "",
+      "recommend_plugins": [
+        {
+          "id": "XutheringWavesUID",
+          "reason": "用于复用鸣潮插件的字体和图片资源；未安装时仍可独立运行",
+          "default_checked": false
+        }
+      ],
       "alias": [
         "todayecho",
         "模拟梭哈声骸"
@@ -358,6 +379,13 @@
       "content": "普通",
       "info": "全功能鸣潮查询插件1127",
       "installMsg": "",
+      "require_plugins": [
+        {
+          "id": "core_kuro",
+          "min_version": "0.1.1",
+          "reason": "提供库洛 API、账号绑定、网页登录与共用数据表"
+        }
+      ],
       "alias": [
         "wwuid",
         "ww",
@@ -562,6 +590,13 @@
       "content": "普通",
       "info": "全功能战双插件",
       "installMsg": "",
+      "require_plugins": [
+        {
+          "id": "core_kuro",
+          "min_version": "0.1.1",
+          "reason": "提供库洛 API、账号绑定、网页登录与共用数据表"
+        }
+      ],
       "alias": [
         "pgr",
         "战双"
@@ -862,6 +897,13 @@
       "type": "tip",
       "content": "普通",
       "info": "多平台聚合解析器。可插拔第三方和自定义的解析器和皮肤包，内置20+平台。",
+      "recommend_plugins": [
+        {
+          "id": "OneBotUID",
+          "reason": "本插件的 [触发解析贴表情、音乐解析为卡片发送] 等功能依赖 OneBotUID，不通过 OneBotUID 连接无法使用上述功能",
+          "default_checked": false
+        }
+      ],
       "alias": [
         "视频解析",
         "parser",
@@ -998,6 +1040,26 @@
         "元插件"
       ]
     },
+    "core_kuro": {
+      "listed_at": "2026-12-20T10:55:00+08:00",
+      "link": "https://github.com/Loping151/core_kuro",
+      "avatar": "https://github.com/Loping151.png",
+      "cover": "https://raw.githubusercontent.com/Loping151/core_kuro/main/ICON.png",
+      "branch": "main",
+      "kind": "meta",
+      "provides": "core_kuro",
+      "type": "info",
+      "content": "元插件",
+      "info": "鸣潮、战双插件共用的库洛基础设施元插件，提供库洛 API、账号绑定、网页登录与共用数据表",
+      "installMsg": "这是 GsCore 元插件，主要向鸣潮、战双等库洛系业务插件提供账号绑定、网页登录、社区 API 与数据表等基础设施，不是独立业务插件，是否继续安装？",
+      "alias": [
+        "core_kuro",
+        "kuro",
+        "库洛",
+        "库街区",
+        "元插件"
+      ]
+    },
     "FunUID": {
       "listed_at": "2026-12-11T12:01:48+08:00",
       "link": "https://github.com/wei-la-ya/FunUID",
@@ -1081,7 +1143,8 @@
     "CalabiyauUID",
     "OverwatchStats",
     "PlanetUID",
-    "core_mihoyo"
+    "core_mihoyo",
+    "core_kuro"
   ],
   "extra": {}
 }
