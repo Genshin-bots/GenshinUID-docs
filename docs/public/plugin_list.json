@@ -621,6 +621,23 @@
         "pgr抽卡"
       ]
     },
+    "WavesGachaSim": {
+      "listed_at": "2026-12-23T09:42:30+08:00",
+      "link": "https://github.com/wei-la-ya/WavesGachaSim",
+      "avatar": "https://github.com/wei-la-ya.png",
+      "cover": "https://raw.githubusercontent.com/wei-la-ya/WavesGachaSim/master/ICON.png",
+      "branch": "master",
+      "type": "tip",
+      "content": "普通",
+      "info": "鸣潮模拟抽卡",
+      "installMsg": "无需额外依赖，纯本地 PIL 出图；安装 XutheringWavesUID 可补充部分立绘与元素/武器信息。卡池列表来自第三方接口，异常时自动使用本地缓存。",
+      "alias": [
+        "鸣潮抽卡",
+        "鸣潮模拟抽卡",
+        "ww抽卡",
+        "wavesgachasim"
+      ]
+    },
     "CCUID": {
       "listed_at": "2026-05-27T18:48:22+08:00",
       "link": "https://github.com/tyql688/CCUID",
@@ -1092,6 +1109,7 @@
     "YumekoSleep",
     "MingChaoBQ",
     "PGRGachaSim",
+    "WavesGachaSim",
     "FunUID"
   ],
   "tool_plugins": [
