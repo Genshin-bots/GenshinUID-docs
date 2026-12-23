@@ -16,7 +16,7 @@ import {
   ImageLightbox,
   NodeMessagePanel,
 } from './chat'
-import type { NodeContent } from './chat/ChatMessageList.vue'
+import type { ChatButton, NodeContent } from './chat/ChatMessageList.vue'
 
 // --- Composables ---
 const {
@@ -74,7 +74,7 @@ const messages = ref<Array<{
   text?: string
   html?: string
   sender?: { nickname: string; avatar: string }
-  buttons?: Array<{ text: string; data: string; style?: number }>
+  buttons?: ChatButton[][]
   nodeData?: NodeContent[] // 合并转发消息数据
 }>>([])
 
@@ -84,6 +84,43 @@ const messageContainer = ref<HTMLElement | null>(null)
 // --- 合并转发面板状态 ---
 const isNodePanelVisible = ref(false)
 const currentNodeData = ref<NodeContent[]>([])
+
+// 与后端 gsuid_core bm_config.json 中 ButtonRow 默认值保持一致
+const DEFAULT_BUTTON_ROW = 2
+
+function isChatButton(value: unknown): value is ChatButton {
+  return typeof value === 'object' && value !== null && ('text' in value || 'data' in value)
+}
+
+function normalizeButtonRows(rawData: unknown): ChatButton[][] {
+  if (!Array.isArray(rawData))
+    return []
+
+  const rows: ChatButton[][] = []
+  let flatBuffer: ChatButton[] = []
+
+  const flushFlatBuffer = () => {
+    for (let i = 0; i < flatBuffer.length; i += DEFAULT_BUTTON_ROW)
+      rows.push(flatBuffer.slice(i, i + DEFAULT_BUTTON_ROW))
+
+    flatBuffer = []
+  }
+
+  for (const item of rawData) {
+    if (Array.isArray(item)) {
+      flushFlatBuffer()
+      const row = item.filter(isChatButton)
+      if (row.length > 0)
+        rows.push(row)
+    }
+    else if (isChatButton(item)) {
+      flatBuffer.push(item)
+    }
+  }
+
+  flushFlatBuffer()
+  return rows
+}
 
 // --- WebSocket ---
 const {
@@ -122,8 +159,8 @@ const {
 
       // 普通消息处理
       const mainContent = data.content.filter((c: any) => c.type !== 'buttons')
-      const buttonContent = data.content.find((c: any) => c.type === 'buttons')
-      const buttons = buttonContent ? buttonContent.data.flat() : []
+      const buttonContents = data.content.filter((c: any) => c.type === 'buttons')
+      const buttons = buttonContents.flatMap((c: any) => normalizeButtonRows(c.data))
 
       const renderedHtml = renderContent(mainContent)
 
@@ -308,7 +345,7 @@ function sendSimpleMessage(text: string) {
   scrollToBottom()
 }
 
-function handleButtonClick(button: { text: string; data: string; style?: number }) {
+function handleButtonClick(button: ChatButton) {
   if (connectionStatus.value !== 'connected' || !ws.value) {
     console.warn('无法发送按钮回调：WebSocket未连接。')
     return

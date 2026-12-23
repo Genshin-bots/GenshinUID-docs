@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { Message, NodeContent } from './ChatMessageList.vue'
+import type { ChatButton, Message, NodeContent } from './ChatMessageList.vue'
 
 const props = defineProps<{
   message: Message
@@ -7,7 +7,7 @@ const props = defineProps<{
 
 const emit = defineEmits<{
   (e: 'resend', text: string): void
-  (e: 'buttonClick', button: { text: string; data: string; style?: number }): void
+  (e: 'buttonClick', button: ChatButton): void
   (e: 'imageClick', src: string): void
   (e: 'mediaClick', payload: { src: string; type: string; element: HTMLElement }): void
   (e: 'copy', payload: { text?: string; html?: string }): void
@@ -93,18 +93,24 @@ function handleNodeClick() {
         </div>
         <div v-if="message.html" class="message-bubble" @click="handleClick" v-html="message.html" />
         <div v-if="message.buttons && message.buttons.length" class="button-container">
-          <button
-            v-for="(button, btnIndex) in message.buttons"
-            :key="btnIndex"
-            class="chat-button"
-            :class="{
-              'style-0': button.style === 0,
-              'style-1': button.style === 1,
-            }"
-            @click="$emit('buttonClick', button)"
+          <div
+            v-for="(row, rowIndex) in message.buttons"
+            :key="rowIndex"
+            class="button-row"
           >
-            {{ button.text || button.data }}
-          </button>
+            <button
+              v-for="(button, btnIndex) in row"
+              :key="btnIndex"
+              class="chat-button"
+              :class="{
+                'style-0': button.style === 0,
+                'style-1': button.style === 1,
+              }"
+              @click="$emit('buttonClick', button)"
+            >
+              {{ button.text || button.data }}
+            </button>
+          </div>
         </div>
       </div>
       <button v-if="message.type === 'sent'" class="copy-button" @click="$emit('copy', { text: message.text, html: message.html })">
@@ -151,6 +157,8 @@ function handleNodeClick() {
 .message-content {
   display: flex;
   flex-direction: column;
+  min-width: 0;
+  max-width: 100%;
 }
 
 .sender-name {
@@ -163,8 +171,10 @@ function handleNodeClick() {
   padding: 0.6rem 1rem;
   border-radius: 12px;
   background-color: var(--vp-c-bg-mute);
+  max-width: 100%;
   word-wrap: break-word;
   overflow-wrap: break-word;
+  overflow-wrap: anywhere;
 }
 
 /* 合并转发消息样式 */
@@ -181,6 +191,7 @@ function handleNodeClick() {
   display: flex;
   align-items: center;
   gap: 8px;
+  min-width: 0;
 }
 
 .node-icon {
@@ -190,6 +201,8 @@ function handleNodeClick() {
 .node-text {
   color: var(--vp-c-text-1);
   font-size: 0.9em;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 .node-hint {
@@ -293,10 +306,21 @@ function handleNodeClick() {
 /* Button styles */
 .button-container {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   gap: 8px;
   margin-top: 8px;
   max-width: 100%;
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  max-width: 100%;
+}
+
+.message-sent .button-row {
+  justify-content: flex-end;
 }
 
 .chat-button {
@@ -309,8 +333,11 @@ function handleNodeClick() {
   transition: background-color 0.2s, color 0.2s, border-color 0.2s;
   border: 1px solid;
   min-width: 40px;
+  max-width: 100%;
   display: inline-flex;
   justify-content: center;
+  text-align: center;
+  overflow-wrap: anywhere;
 }
 
 /* Style 0: 灰色线框 */

@@ -222,6 +222,10 @@ function getMessagePreview(msg: NodeMessage): string {
   border-radius: 12px;
   color: #333333;
   font-size: 0.9em;
+  max-width: 100%;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  overflow-wrap: anywhere;
 }
 
 /* v-html 内容的样式需要用 :deep() */

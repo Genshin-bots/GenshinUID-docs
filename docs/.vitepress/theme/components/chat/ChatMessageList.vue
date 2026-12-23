@@ -16,6 +16,12 @@ export interface NodeContent {
   messages: NodeMessage[]
 }
 
+export interface ChatButton {
+  text: string
+  data: string
+  style?: number
+}
+
 export interface Message {
   type: 'sent' | 'received' | 'system' | 'node'
   text?: string
@@ -24,11 +30,7 @@ export interface Message {
     nickname: string
     avatar: string
   }
-  buttons?: Array<{
-    text: string
-    data: string
-    style?: number
-  }>
+  buttons?: ChatButton[][]
   // 合并转发相关字段
   nodeData?: NodeContent[] // 合并转发的消息列表
 }
@@ -39,7 +41,7 @@ const props = defineProps<{
 
 const emit = defineEmits<{
   (e: 'resend', text: string): void
-  (e: 'buttonClick', button: { text: string; data: string; style?: number }): void
+  (e: 'buttonClick', button: ChatButton): void
   (e: 'imageClick', src: string): void
   (e: 'copy', payload: { text?: string; html?: string }): void
   (e: 'nodeClick', nodeData: NodeContent[]): void // 打开合并转发面板
