@@ -1077,6 +1077,26 @@
         "钓鱼",
         "木鱼"
       ]
+    },
+    "core_qqbot": {
+      "listed_at": "2026-12-24T04:05:00+08:00",
+      "link": "https://github.com/MimoKit/core_qqbot",
+      "avatar": "https://github.com/MimoKit.png",
+      "cover": "https://raw.githubusercontent.com/MimoKit/core_qqbot/main/ICON.png",
+      "branch": "main",
+      "kind": "meta",
+      "provides": "qqbot",
+      "type": "info",
+      "content": "元插件",
+      "info": "QQ 官方机器人基础设施元插件，统一管理 AppID/AppSecret、AccessToken、官方素材图库上传与 Markdown/按钮构造发送",
+      "installMsg": "这是 GsCore 元插件，主要向其他业务插件提供 QQ 官方机器人凭证管理、官方素材图库上传及 Markdown/按钮构造发送等基础设施，不是独立业务插件，是否继续安装？",
+      "alias": [
+        "core_qqbot",
+        "qqbot",
+        "qq官方",
+        "qqmarkdown",
+        "元插件"
+      ]
     }
   },
   "adapter_plugins": [
@@ -1144,7 +1164,8 @@
     "OverwatchStats",
     "PlanetUID",
     "core_mihoyo",
-    "core_kuro"
+    "core_kuro",
+    "core_qqbot"
   ],
   "extra": {}
 }
