@@ -749,8 +749,15 @@
       "branch": "main",
       "type": "tip",
       "content": "普通",
-      "info": "我的世界多功能群服互联插件",
+      "info": "多功能我的世界插件",
       "installMsg": "",
+      "recommend_plugins": [
+        {
+          "id": "MCAdapter",
+          "reason": "如需群服互联功能请安装 MCAdapter 插件，否则功能无法对应使用",
+          "default_checked": true
+        }
+      ],
       "alias": [
         "mc",
         "minecraft",
@@ -1077,11 +1084,29 @@
         "钓鱼",
         "木鱼"
       ]
+    },
+    "MCAdapter": {
+      "listed_at": "2027-01-01T12:55:00+08:00",
+      "link": "https://github.com/sssysy/MCAdapter",
+      "avatar": "https://github.com/sssysy.png",
+      "cover": "https://raw.githubusercontent.com/sssysy/MCAdapter/master/ICON.png",
+      "branch": "master",
+      "type": "tip",
+      "content": "普通",
+      "info": "适用于早柚核心的我的世界 QueQiao V2 适配器",
+      "installMsg": "",
+      "alias": [
+        "mcadapter",
+        "mc适配器",
+        "鹊桥适配器",
+        "queqiaoadapter"
+      ]
     }
   },
   "adapter_plugins": [
     "OneBotUID",
-    "QQBotUID"
+    "QQBotUID",
+    "MCAdapter"
   ],
   "fun_plugins": [
     "PsyTest",
